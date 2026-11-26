@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // Initialize and add the map
 function initMap() {
   // The location of Uluru
-  const uluru = { lat: 47.27746723439751, lng: 11.432607953562982};
+  const uluru = { lat: 47.27746723439751, lng: 11.432607953562982}; 
   // The map, centered at Uluru
   const map = new google.maps.Map(document.getElementById("map"), {
     zoom: 10,
